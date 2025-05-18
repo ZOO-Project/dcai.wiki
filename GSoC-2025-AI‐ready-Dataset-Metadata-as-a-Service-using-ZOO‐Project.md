@@ -67,7 +67,7 @@ While the ZOO-Project already offers solid support for OGC-compliant geoprocessi
 
 * Introduce myself to the ZOO-Project mentor(s) and other community members
 * Request writing access to the OSGeo wiki for editing all my project-related information.
-* Created OSGeo wiki user page [3] and forked ZOO-project repository to GitHub [4].
+* Created OSGeo wiki user page and forked ZOO-project repository to GitHub.
 * Set up the development environment for the ZOO-project locally.
 * Setup wiki page for tracking weekly progress of the project
 * Added the links to the wiki page and the public repository in the OSGeo Accepted Students' wiki page.
