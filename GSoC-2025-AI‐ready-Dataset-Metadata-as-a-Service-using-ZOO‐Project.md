@@ -63,17 +63,17 @@ While the ZOO-Project already offers solid support for OGC-compliant geoprocessi
 
 ## Community Bonding Period
 
-* Introduce myself to the community, interact with my mentors, and learn more about ZOO-Project. 
+* Introduce myself to the community, interact with my mentors, and learn more about ZOO-Project.
+* Study GSoC students guide and the OSGeo recommendations for students.
 * Understand the coding style, generating documentation, and the interaction of ZOO-Project with other applications.
 * Request writing access to the OSGeo wiki for editing all my project-related information.
-* Set up a wiki page to keep track of my progress. 
 * Created OSGeo wiki user page and forked ZOO-project repository to GitHub.
 * Set up the development environment for the ZOO-project locally.
 * Setup wiki page for tracking weekly progress of the project
 * Added the links to the wiki page and the public repository in the OSGeo Accepted Students' wiki page.
 * Participate in community discussions, meetings, or forums to engage with the project
 * Created ZOO-Project wiki page on GitHub and updated the proposal in the zoo repository, where all my weekly reports will be uploaded for feedback and suggestions
-* Study GSoC students guide and the OSGeo recommendations for students.
+
 ### Community Bonding Period Report 
   * Created [OSGeo profile](https://wiki.osgeo.org/wiki/User:HarshShinde) and linked it to the GSoC 2025 [Accepted Students wiki page](https://wiki.osgeo.org/wiki/Google_Summer_of_Code_2025_Accepted#Accepted_Proposals).
   * Set up [project wiki page](https://github.com/HarshShinde0/HarshShinde0/ZOO-AI-DATASET-MAAS/wiki/GSoC-2025-AI‐ready-Dataset-Metadata-as-a-Service-using-ZOO‐Project) with project summary, and placeholders for weekly reports and deliverables.
