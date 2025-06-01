@@ -9,8 +9,6 @@ Table of Contents
    * [Participants](#participants)
    * [Timeline](#timeline)
       * [Community Bonding Period](#community-bonding-period)
-         * [Week -1](#week--1)
-         * [Week 0](#week-0)
       * [First Coding Period](#first-coding-period)
          * [Week 1](#week-1)
          * [Week 2](#week-2)
@@ -87,16 +85,6 @@ While the ZOO-Project already offers solid support for OGC-compliant geoprocessi
   * Develop Python scripts to fetch and preprocess time series data from **Google Earth Engine** and the **CEDA Portal**. 
   * Design and generate valid **GeoCroissant-compliant JSON-LD metadata files** for the retrieved datasets.
   * Set up and test **Earth Engine** and **CEDA data ingestion workflows**, including documentation for reproducibility.
-
-
-### Week -0
-
-TBD
-
-### Week 1
-
-TBD
-
 
 ## First Coding Period
 
