@@ -65,8 +65,10 @@ While the ZOO-Project already offers solid support for OGC-compliant geoprocessi
 
 ## Community Bonding Period
 
-* Introduce myself to the ZOO-Project mentor(s) and other community members
+* Introduce myself to the community, interact with my mentors, and learn more about ZOO-Project. 
+* Understand the coding style, generating documentation, and the interaction of ZOO-Project with other applications.
 * Request writing access to the OSGeo wiki for editing all my project-related information.
+* Set up a wiki page to keep track of my progress. 
 * Created OSGeo wiki user page and forked ZOO-project repository to GitHub.
 * Set up the development environment for the ZOO-project locally.
 * Setup wiki page for tracking weekly progress of the project
@@ -74,6 +76,17 @@ While the ZOO-Project already offers solid support for OGC-compliant geoprocessi
 * Participate in community discussions, meetings, or forums to engage with the project
 * Created ZOO-Project wiki page on GitHub and updated the proposal in the zoo repository, where all my weekly reports will be uploaded for feedback and suggestions
 * Study GSoC students guide and the OSGeo recommendations for students.
+### Community Bonding Period Report 
+  * Created [OSGeo profile](https://wiki.osgeo.org/wiki/User:HarshShinde) and linked it to the GSoC 2025 [Accepted Students wiki page](https://wiki.osgeo.org/wiki/Google_Summer_of_Code_2025_Accepted#Accepted_Proposals).
+  * Set up [project wiki page](https://github.com/HarshShinde0/HarshShinde0/ZOO-AI-DATASET-MAAS/wiki/GSoC-2025-AI‐ready-Dataset-Metadata-as-a-Service-using-ZOO‐Project) with project summary, and placeholders for weekly reports and deliverables.
+  * Initialized the basic folder structure for implementing the AI-ready Dataset Metadata as a Service using ZOO-Project.
+  * Explored the ZOO-Project codebase and identified integration points relevant to GeoCroissant metadata generation and Earth Engine data ingestion.
+  * Interacted with mentors and participated in community discussions for onboarding and project clarity.
+### Plans for the Coding Period
+  * Start implementing **Time Series Integration** using the **Earth Engine Catalog**, aligned with the **GeoCroissant** metadata model.
+  * Develop Python scripts to fetch and preprocess time series data from **Google Earth Engine** and the **CEDA Portal**. 
+  * Design and generate valid **GeoCroissant-compliant JSON-LD metadata files** for the retrieved datasets.
+  * Set up and test **Earth Engine** and **CEDA data ingestion workflows**, including documentation for reproducibility.
 
 
 ### Week -0
