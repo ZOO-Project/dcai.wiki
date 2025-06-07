@@ -111,7 +111,7 @@ visualized sample satellite images and corresponding annotation masks using `ras
 * No
 ---
 
-### Week 2
+### Week 2 - Report (June 9th - June 15th)
 
 TBD
 
