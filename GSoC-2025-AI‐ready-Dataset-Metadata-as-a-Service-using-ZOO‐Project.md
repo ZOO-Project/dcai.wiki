@@ -92,9 +92,24 @@ While the ZOO-Project already offers solid support for OGC-compliant geoprocessi
 
 ## First Coding Period
 
-### Week 1
+### Week 1 - Report (June 2nd - June 8th)
 
-TBD
+### What did I get done this week?
+
+* Explored the `GeoCroissant` data format and the `mlcroissant` Python library.
+* Installed and configured required Python packages (`mlcroissant`, `rasterio`, `datasets`, `torch`, etc.) for geospatial machine learning workflows.
+* Programmatically generated Croissant-compatible JSON-LD metadata for the HLS Burn Scars dataset using the `mlcroissant` library.
+* Validated the metadata and resolved warnings related to missing fields (`citeAs`, `datePublished`, `version`).
+* Created a custom Hugging Face dataset loading script (`hls.py`) for the HLS Burn Scars dataset, enabling seamless integration with the `datasets` library.
+* Loaded and explored the dataset’s training split using the custom script and 
+visualized sample satellite images and corresponding annotation masks using `rasterio` and `matplotlib`.
+* Developed a PyTorch data pipeline (`BurnScarsDataset`) to handle loading and preprocessing of geospatial image-mask pairs.
+* Implemented a U-Net architecture in PyTorch and trained the model.
+
+### Am I blocked on anything?
+
+* No
+---
 
 ### Week 2
 
