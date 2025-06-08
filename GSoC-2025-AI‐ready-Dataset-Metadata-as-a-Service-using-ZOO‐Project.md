@@ -94,7 +94,7 @@ While the ZOO-Project already offers solid support for OGC-compliant geoprocessi
 
 ### Week 1
 
-*Week 1 - Report (June 2nd - June 8th)
+* Week 1 - Report (June 2nd - June 8th)
 
 ### What did I get done this week?
 
