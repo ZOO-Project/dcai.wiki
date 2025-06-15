@@ -115,7 +115,18 @@ visualized sample satellite images and corresponding annotation masks using `ras
 
 ### Week 2 - Report (June 9th - June 15th)
 
-TBD
+**1. What did I get done this week?**
+
+*  **Parsed GeoCroissant metadata**: Implemented a parser to convert GeoCroissant metadata (`croissant.json`) into a valid STAC `Item` object using `pystac`.
+* **Mapped fields between GeoCroissant and STAC**: Documented and translated key fields (e.g., `identifier` → `id`, `distribution` → `assets`, etc.).
+* **Handled spatial and temporal metadata**: Inferred geometry, bounding box, and temporal coverage (start, end, midpoint) from metadata and description.
+*  **Asset management**: Mapped Croissant `distribution` to STAC `assets`, inferred correct `media_type`, and added roles (e.g., `data`, `metadata`, `documentation`).
+* **STAC extensions support**: Added support for the [STAC Table Extension](https://github.com/stac-extensions/table) and integrated column metadata using `pystac.extensions.table`.
+* **Output and validation**: Generated and saved a valid STAC item (`stac_item.json`) and confirmed validity using `stac-validator`.
+
+### Am I blocked on anything?
+
+* No
 ---
 ### Week 3
 
