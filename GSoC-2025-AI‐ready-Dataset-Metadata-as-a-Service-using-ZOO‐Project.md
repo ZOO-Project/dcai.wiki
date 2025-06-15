@@ -115,7 +115,7 @@ visualized sample satellite images and corresponding annotation masks using `ras
 
 ### Week 2 - Report (June 9th - June 15th)
 
-**1. What did I get done this week?**
+**What did I get done this week?**
 
 *  **Parsed GeoCroissant metadata**: Implemented a parser to convert GeoCroissant metadata (`croissant.json`) into a valid STAC `Item` object using `pystac`.
 * **Mapped fields between GeoCroissant and STAC**: Documented and translated key fields (e.g., `identifier` → `id`, `distribution` → `assets`, etc.).
