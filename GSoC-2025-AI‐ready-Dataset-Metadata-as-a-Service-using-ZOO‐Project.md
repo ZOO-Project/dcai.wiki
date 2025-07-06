@@ -146,11 +146,36 @@ visualized sample satellite images and corresponding annotation masks using `ras
 ----
 ### Week 4
 
-TBD
+**What did I get done this week?**
+* Implemented STAC to GeoCroissant converter in Python with validation and full metadata preservation.
+* Handled `references`, `item_assets`, and `distribution` fields for improved dataset interoperability.
+* Introduced custom fields like `geocr:visualizations` and `geocr:summaries` to retain extra STAC context.
+* Ensured compliance with Croissant and GeoCroissant specs including checksum, encoding format, and record structure.
+* Developed a visual map overlay using Folium for AGB dataset with raster, GPKG tile boundaries, and training data points.
+* Validated and exported the final `croissant.json` with support for visualization and external STAC item linking.
+
+### Am I blocked on anything?
+
+* No
 
 ### Week 5 
 
-TBD
+**What did I get done this week?**
+**GeoCroissant Implementation**: Successfully integrated GeoCroissant support into Hugging Face’s dataset viewer for geospatial datasets.
+
+* **Implementation**: `services/worker/src/worker/job_runners/dataset/croissant_crumbs.py`
+* **Tests**: `services/worker/tests/job_runners/dataset/test_croissant_crumbs.py`
+  
+* Geospatial File Detection: Added detection logic for common geospatial file formats including:
+`.tif`, `.shp`, `.geojson`, `.kml`, `.gpkg`, and other widely-used formats.
+
+* GeoCroissant Context Integration: Extended the Croissant JSON-LD context to include GeoCroissant-specific properties: `geo:lat`, `geo:long`, `geo:alt`, `geo:accuracy`, `geo:timestamp`. These properties are conditionally added only when geospatial files are detected.
+* Testing & Documentation: Created and ran extensive test suites to verify GeoCroissant context inclusion and geospatial file detection logic. All tests passed successfully in the `croissant-test` environment.
+* Code Management: Cleaned up temporary files, maintained production-ready code, and pushed implementation to GitHub fork.
+
+### Am I blocked on anything?
+
+* No
 
 ### Week 6 
 
