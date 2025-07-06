@@ -157,7 +157,7 @@ visualized sample satellite images and corresponding annotation masks using `ras
 ### Am I blocked on anything?
 
 * No
-
+---
 ### Week 5 
 
 **What did I get done this week?**
@@ -177,7 +177,7 @@ visualized sample satellite images and corresponding annotation masks using `ras
 ### Am I blocked on anything?
 
 * No
-
+---
 ### Week 6 
 
 TBD
