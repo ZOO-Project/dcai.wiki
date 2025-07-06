@@ -161,6 +161,7 @@ visualized sample satellite images and corresponding annotation masks using `ras
 ### Week 5 
 
 **What did I get done this week?**
+
 **GeoCroissant Implementation**: Successfully integrated GeoCroissant support into Hugging Face’s dataset viewer for geospatial datasets.
 
 * **Implementation**: `services/worker/src/worker/job_runners/dataset/croissant_crumbs.py`
