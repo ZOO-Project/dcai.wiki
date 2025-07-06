@@ -90,6 +90,8 @@ While the ZOO-Project already offers solid support for OGC-compliant geoprocessi
 ### Am I blocked on anything?
   * No, I am not currently blocked on anything.
 
+---
+
 ## First Coding Period
 
 ### Week 1
