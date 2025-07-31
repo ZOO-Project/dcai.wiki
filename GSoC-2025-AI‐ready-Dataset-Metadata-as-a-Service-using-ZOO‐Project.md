@@ -182,7 +182,7 @@ visualized sample satellite images and corresponding annotation masks using `ras
 ---
 ### Week 6 
 
-** What did I get done this week?**
+**What did I get done this week?**
 * Explored and analyzed the NASA POWER Zarr timeseries datacube using AWS S3 and Xarray.
 * Loaded and inspected the datacube structure, including dimensions, variables, and metadata.
 * Developed and validated functions to convert the Zarr datacube into GeoCroissant JSON-LD, with type inference and metadata cleaning.
