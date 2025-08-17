@@ -243,12 +243,27 @@ visualized sample satellite images and corresponding annotation masks using `ras
 ---
 
 ### Week 10
+**What did I get done this week?**
+*  Implemented the optional `mlcroissant[geo]` extension for geospatial support.
+*  Updated `pyproject.toml` to include all required geo dependencies (`geopandas`, `shapely`, `pyproj`, `rasterio`, `pystac`) under the `[project.optional-dependencies]` section.
+*  Developed a robust `stac_to_geocroissant` converter supporting both file and dictionary inputs, with comprehensive mapping of STAC fields to GeoCroissant JSON-LD.
+* Validated the workflow by converting sample STAC catalogs to GeoCroissant format and confirming output with the standard `mlcroissant validate` CLI.
+* Demonstrated the complete workflow in Jupyter Lab, from installation to conversion and validation.
+### Am I blocked on anything?
 
-TBD
+* No
+---
 
 ### Week 11
+**What did I get done this week?**
+* Added new functionality to `geo/converters.py` for enhanced geospatial data conversion.
+* Created `geo/converters_test.py` with unit tests to ensure reliability of the new converter logic.
+* Improved handling of geospatial formats and edge cases in the converter.
+*  Validated the new converter with both sample and real geospatial datasets, confirming correct output.
+### Am I blocked on anything?
 
-TBD
+* No
+---
 
 ### Week 12
 
