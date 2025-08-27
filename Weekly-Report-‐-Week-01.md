@@ -21,4 +21,5 @@ visualized sample satellite images and corresponding annotation masks using `ras
 
 * No
 
-Links: [Introduction to GeoCroissant]: https://github.com/HarshShinde0/ZOO-AI-DATASET-MAAS/tree/main/Introduction%20to%20Geocroissant
+Links: 
+[Introduction to GeoCroissant]: https://github.com/HarshShinde0/ZOO-AI-DATASET-MAAS/tree/main/Introduction%20to%20Geocroissant
