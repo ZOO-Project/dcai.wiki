@@ -1,4 +1,4 @@
-### AI-ready Dataset Metadata as a Service using ZOO-Project
+# AI-ready Dataset Metadata as a Service using ZOO-Project
 
 ## Brief Description
 
