@@ -17,7 +17,7 @@ visualized sample satellite images and corresponding annotation masks using `ras
 * Write Python scripts to GeoCroissant to STAC conversion and document the key differences between the GeoCroissant and STAC metadata formats.
 * Explore existing tools or libraries that can support or simplify the conversion, and test the conversion script on the metadata.
 
-### Am I blocked on anything?
+## Am I blocked on anything?
 
 * No
 
