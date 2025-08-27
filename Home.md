@@ -7,7 +7,7 @@
 ![image](https://summerofcode.withgoogle.com/assets/media/logo.svg)
 <svg xmlns="http://www.w3.org/2000/svg" width="351" height="91" viewBox="0 0 351 91">
   <rect width="100%" height="100%" fill="#fff"/>
-  <!-- Place the rest of your original SVG logo here -->
+  <![image](https://summerofcode.withgoogle.com/assets/media/logo.svg)>
   <g>
     <path fill="#F4B400" d="M62.7 0C50.4 0 40.5 9.9 40.5 22.2c0 7.8 4.2 14.8 10.7 18.8v11.4c0 2.6 2.1 4.8 4.8 4.8h12c2.6 0 4.8-2.1 4.8-4.8V41c6.5-4 10.7-11 10.7-18.8C84.9 9.9 74.9 0 62.7 0zm7.7 50.2h-15.4c-1.7 0-3-1.3-3-3V37.5c2.6 1.3 5.5 2 8.6 2s6-0.7 8.6-2v9.7c0 1.7-1.3 3-3 3zm-7.7-13.2c-10.5 0-19-8.5-19-19s8.5-19 19-19 19 8.5 19 19-8.5 19-19 19z"/>
     <!-- More paths and shapes as per your original SVG logo -->
