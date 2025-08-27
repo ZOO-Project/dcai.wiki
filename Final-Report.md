@@ -11,13 +11,13 @@ The project aims to enhance the ZOO-Project with native support for GeoCroissant
 
 While the ZOO-Project already offers solid support for OGC-compliant geoprocessing, it currently doesn’t have built-in support for GeoCroissant—a metadata standard designed specifically for AI-ready geospatial datasets. There are no tools available within ZOO to help users create or validate this kind of metadata or to connect easily with existing platforms like STAC, Earth Engine, or machine learning hubs like HuggingFace and Kaggle. It also lacks workflows that can help users check the quality of their training data or fix common issues like annotation errors or bias. This project aims to fill those gaps and bring these much-needed features to the ZOO-Project.
 
-# Potential Future Work
-Expanding support to platforms like OpenML through geospatial attribute addons and finalizing pending integrations, such as Hugging Face dataset viewer compatibility, will make the ecosystem more robust, accessible, and widely adoptable.
-
 # Benefits to the community/Additions the project will bring to the software:
 
 # Outcomes of this GSoC
 ## The various components tested as part of GSoC are:
+
+# Potential Future Work
+Expanding support to platforms like OpenML through geospatial attribute addons and finalizing pending integrations, such as Hugging Face dataset viewer compatibility, will make the ecosystem more robust, accessible, and widely adoptable.
 
 # What I Have Learned
 
