@@ -1,6 +1,7 @@
 # AI-ready Dataset Metadata as a Service using ZOO-Project
 
 ![ZOO-Project](https://github.com/dhruvmehtaaa/ZOO-Project/assets/64071840/e4fd1760-18b6-4524-8442-f9101f5d747d)
+<img src="https://theodi.hacdn.io/media/images/Croissant-Hero2.2e16d0ba.fill-2220x904.png" alt="MLC-Croissant" width="1000" height="300">
 ![GSoC](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8F73S1GJBOzavG9zSAr4sHhK1yFsf2TZHmQ&s)
 ![OSGeo](https://www.osgeo.org/wp-content/themes/roots/assets/img/logo-osgeo.svg)
 
