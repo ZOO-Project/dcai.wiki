@@ -19,6 +19,7 @@ While the ZOO-Project already offers solid support for OGC-compliant geoprocessi
 ## The various components tested as part of GSoC are:
 
 # Future Work
+Expanding support to platforms like OpenML through geospatial attribute addons and finalizing pending integrations, such as Hugging Face dataset viewer compatibility, will make the ecosystem more robust, accessible, and widely adoptable.
 
 # What I Have Learned
 
