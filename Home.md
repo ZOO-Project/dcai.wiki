@@ -30,8 +30,8 @@ While the ZOO-Project already offers solid support for OGC-compliant geoprocessi
 
 ## Participants
 
-| Title | GitHub Handle | Name |
-| ----- | ------------- | ---- |
-| 1st Mentor | [@cOsprey](https://github.com/cOsprey)| Chetan Mahajan |
-| 2nd Mentor | [@gfenoy](https://github.com/gfenoy) | Gérald Fenoy |
-| Student Developer | [@HarshShinde0](https://github.com/HarshShinde0) | Harsh Shinde |
+| Title            | Name           | GitHub Handle                  |
+|------------------|---------------|-------------------------------|
+| 1st Mentor       | Chetan Mahajan| [@cOsprey](https://github.com/cOsprey)   |
+| 2nd Mentor       | Gérald Fenoy  | [@gfenoy](https://github.com/gfenoy)     |
+| Student Developer| Harsh Shinde  | [@HarshShinde0](https://github.com/HarshShinde0) |
