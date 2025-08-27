@@ -1,6 +1,6 @@
 ### Community Bonding Period (May 8 – June 1)
 
-***
+*
 
 ### Community Bonding Period Report 
   * Created [OSGeo profile](https://wiki.osgeo.org/wiki/User:HarshShinde) and linked it to the GSoC 2025 [Accepted Students wiki page](https://wiki.osgeo.org/wiki/Google_Summer_of_Code_2025_Accepted#Accepted_Proposals).
