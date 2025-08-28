@@ -19,4 +19,4 @@
 
 * No
 
-Links: [GeoCroissant to GeoDCAT](https://github.com/HarshShinde0/ZOO-AI-DATASET-MAAS/tree/main/GeoCroissant%20to%20GeoDCAT)
+Links: [GeoCroissant to GeoDCAT](https://github.com/ZOO-Project/dcai/tree/main/GeoCroissant%20to%20GeoDCAT)
