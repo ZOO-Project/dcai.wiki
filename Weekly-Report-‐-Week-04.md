@@ -19,4 +19,4 @@
 
 * No
 
-Links: [STAC to GeoCroissant](https://github.com/HarshShinde0/ZOO-AI-DATASET-MAAS/tree/main/STAC%20to%20GeoCroissant)
+Links: [STAC to GeoCroissant](https://github.com/ZOO-Project/dcai/tree/main/STAC%20to%20GeoCroissant)
