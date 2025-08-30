@@ -21,6 +21,8 @@ This project introduces Data-Centric AI (DCAI) workflows with support for GeoCro
 * Improved discoverability and usability of datasets for AI workflows.
 * A foundation for seamless integration with broader geospatial and AI ecosystems.
 
+_For detailed implementation examples and workflows, please refer to the [Log of Pull Requests](#log-of-pull-requests) section below._
+
 # Potential Future Work
 After the completion of the core integrations, I aim to expand support to platforms like OpenML by adding geospatial attribute addons and finalizing pending integrations, such as compatibility with the Hugging Face dataset viewer. This will enhance the ecosystem's robustness, accessibility, and adoption potential. Additionally, I plan to explore further improvements based on community feedback and extended testing.
 
