@@ -69,7 +69,7 @@ Link to all the Pull Requests made in GSoC Project
 * **Project Wiki:** [Project Wiki Home](https://github.com/ZOO-Project/dcai/wiki)
 * **Final Report:** [View Final Report](https://github.com/ZOO-Project/dcai/wiki/Final-Report)
 
-I am truly grateful to be a part of the wonderful **GSoC** and **OSGeo** communities. This program has been an incredible learning journey, helping me enhance my understanding of open-source contributions and significantly improve my programming skills. I would like to express my heartfelt thanks to my mentors, **Chetan Mahajan** and **Gérald Fenoy**, for their **incredible guidance** and continuous support throughout the program, as well as to the entire community for their encouragement and constructive feedback during my GSoC journey.  
+I am truly grateful to be a part of the wonderful **GSoC** and **OSGeo** communities. This program has been an incredible learning journey, helping me enhance my understanding of open-source contributions and significantly improve my programming skills. I would like to express my heartfelt thanks to my mentors, **Gérald Fenoy** and **Chetan Mahajan**, for their **incredible guidance** and continuous support throughout the program, as well as to the entire community for their encouragement and constructive feedback during my GSoC journey.  
 
 Thank you and Regards,  
 **Harsh Shinde**
