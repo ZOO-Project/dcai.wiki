@@ -1,6 +1,6 @@
 # Title and Organization
 
-* **Project:** AI-ready Dataset Metadata as a Service using ZOO-Project
+* **Project:** AI-ready Dataset Metadata as a Service
 * **Organization:** OSGeo (Open Source Geospatial Foundation), ZOO-Project
 
 # Abstract
