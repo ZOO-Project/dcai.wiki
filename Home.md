@@ -16,7 +16,7 @@ While the ZOO-Project already offers solid support for OGC-compliant geoprocessi
 
 ## Deliverables
 
- * Integration of GeoCroissant metadata support into ZOO-Project as OGC API – Processes
+ * Integration of GeoCroissant metadata support into OGC API – Processes
  * Services for metadata generation, validation, and conversion from STAC, Earth Engine, HuggingFace, and Kaggle
  * REST endpoints for metadata hosting and JSON-LD-based service chaining
  * Implementation of Data-Centric AI workflows using Cleanlab for label noise and bias detection
